@@ -1,0 +1,5 @@
+usuarios\user\service\UserService.class
+usuarios\user\controller\UserController.class
+usuarios\user\UserApplication.class
+usuarios\user\repository\UserRepository.class
+usuarios\user\models\User.class
